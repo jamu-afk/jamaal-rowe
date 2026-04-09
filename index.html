@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jamaal Rowe — Proven Sales Performance</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #1d1d1f;
+      --grey-dark: #424245;
+      --grey: #6e6e73;
+      --grey-light: #86868b;
+      --grey-bg: #f5f5f7;
+      --white: #fbfbfd;
+      --blue: #0071e3;
+      --blue-hover: #0077ed;
+      --star: #ff9500;
+      --card-border: rgba(0,0,0,0.06);
+      --section-border: rgba(0,0,0,0.08);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: var(--white);
+      color: var(--black);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      text-align: center;
+      padding: 100px 24px 80px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--blue);
+      letter-spacing: 0.01em;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 7vw, 4.5rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+      color: var(--black);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #0071e3, #40a9ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: var(--grey);
+      max-width: 640px;
+      margin: 0 auto 44px;
+      line-height: 1.6;
+      font-weight: 400;
+    }
+
+    .hero-stats {
+      display: inline-flex;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-stat { text-align: center; }
+
+    .hero-stat-number {
+      display: block;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--black);
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.8rem;
+      color: var(--grey-light);
+      font-weight: 500;
+      margin-top: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .hero-divider {
+      width: 40px;
+      height: 1px;
+      background: var(--section-border);
+      transform: rotate(90deg);
+    }
+
+    .google-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 36px;
+      padding: 8px 20px;
+      border-radius: 980px;
+      background: var(--grey-bg);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--grey);
+    }
+
+    .google-pill svg { flex-shrink: 0; }
+
+    /* ── SKILLS MAP ── */
+    .skills-section {
+      padding: 72px 24px;
+      border-top: 1px solid var(--section-border);
+      background: var(--white);
+    }
+
+    .skills-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .section-eyebrow {
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .section-heading {
+      text-align: center;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--black);
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--grey);
+      max-width: 560px;
+      margin: 0 auto 48px;
+      line-height: 1.6;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-card {
+      background: var(--grey-bg);
+      border-radius: 16px;
+      padding: 24px 24px 20px;
+      transition: transform 0.3s cubic-bezier(.25,.1,.25,1), box-shadow 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+    }
+
+    .skill-icon {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .skill-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 6px;
+    }
+
+    .skill-proof {
+      font-size: 0.82rem;
+      color: var(--grey);
+      line-height: 1.55;
+      margin-bottom: 12px;
+    }
+
+    .skill-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--blue);
+      background: rgba(0,113,227,0.08);
+      padding: 3px 10px;
+      border-radius: 980px;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── MARQUEE STRIP ── */
+    .marquee-strip {
+      padding: 40px 0;
+      border-top: 1px solid var(--section-border);
+      border-bottom: 1px solid var(--section-border);
+      overflow: hidden;
+      background: var(--white);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 48px;
+      animation: marquee 35s linear infinite;
+      width: max-content;
+    }
+
+    .marquee-track:hover { animation-play-state: paused; }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .marquee-item {
+      flex-shrink: 0;
+      font-size: 1.05rem;
+      color: var(--grey-light);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .marquee-item strong { color: var(--black); font-weight: 600; }
+
+    /* ── FEATURED SECTION ── */
+    .featured-section {
+      background: var(--grey-bg);
+      padding: 80px 24px;
+    }
+
+    .section-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 900px) {
+      .featured-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .featured-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 28px; }
+      .hero-stat-number { font-size: 2rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 32px 28px 28px;
+      position: relative;
+      transition: transform 0.35s cubic-bezier(.25,.1,.25,1), box-shadow 0.35s cubic-bezier(.25,.1,.25,1);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    }
+
+    .card-skill-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: 980px;
+      margin-bottom: 14px;
+    }
+
+    .tag-discovery { background: rgba(0,113,227,0.1); color: #0071e3; }
+    .tag-consultative { background: rgba(88,86,214,0.1); color: #5856d6; }
+    .tag-upsell { background: rgba(52,199,89,0.1); color: #248a3d; }
+    .tag-closing { background: rgba(255,149,0,0.1); color: #c93400; }
+    .tag-hustle { background: rgba(255,59,48,0.1); color: #d70015; }
+    .tag-objection { background: rgba(175,82,222,0.1); color: #af52de; }
+    .tag-competitive { background: rgba(0,199,190,0.1); color: #00806a; }
+    .tag-rapport { background: rgba(255,45,85,0.1); color: #d70040; }
+    .tag-retention { background: rgba(90,200,250,0.1); color: #0071a4; }
+
+    .card-stars {
+      color: var(--star);
+      font-size: 0.85rem;
+      letter-spacing: 3px;
+      margin-bottom: 16px;
+    }
+
+    .card-quote {
+      font-size: 0.94rem;
+      color: var(--grey-dark);
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .card-quote .highlight {
+      color: var(--black);
+      font-weight: 600;
+    }
+
+    .card-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--card-border);
+    }
+
+    .card-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--grey-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--grey);
+      flex-shrink: 0;
+    }
+
+    .card-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .card-meta {
+      font-size: 0.72rem;
+      color: var(--grey-light);
+      margin-top: 2px;
+    }
+
+    /* ── ALL REVIEWS ── */
+    .all-section {
+      padding: 80px 24px;
+      background: var(--white);
+    }
+
+    .all-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .all-grid .card {
+      background: var(--grey-bg);
+      box-shadow: none;
+    }
+
+    .all-grid .card:hover {
+      background: #ffffff;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 60px 24px;
+      border-top: 1px solid var(--section-border);
+    }
+
+    .footer-name {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 4px;
+    }
+
+    .footer-role {
+      font-size: 0.95rem;
+      color: var(--grey);
+      margin-bottom: 24px;
+    }
+
+    .footer-note {
+      font-size: 0.78rem;
+      color: var(--grey-light);
+      max-width: 420px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* ── FADE-IN ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <p class="hero-eyebrow">100+ Five-Star Google Reviews</p>
+  <h1>The proof is in<br>the <span>pipeline</span>.</h1>
+  <p class="hero-sub">Every review below was left unprompted by a real customer who named Jamaal directly. These aren't satisfaction surveys — they're proof of consultative selling, needs discovery, objection handling, and closing under pressure. The skills that drive SaaS revenue.</p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-number">5.0</span>
+      <span class="hero-stat-label">Average</span>
+    </div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-number">100+</span>
+      <span class="hero-stat-label">Reviews</span>
+    </div>
+    <div class="hero-divider"></div>
+    <div class="hero-stat">
+      <span class="hero-stat-number">100%</span>
+      <span class="hero-stat-label">Five Star</span>
+    </div>
+  </div>
+  <div class="google-pill">
+    <svg width="16" height="16" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59A14.5 14.5 0 019.5 24c0-1.59.28-3.14.76-4.59l-7.98-6.19A23.99 23.99 0 000 24c0 3.77.87 7.34 2.44 10.52l8.09-5.93z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+    Verified on Google Reviews
+  </div>
+</section>
+
+<!-- ── SKILLS MAP ── -->
+<section class="skills-section">
+  <div class="skills-inner">
+    <p class="section-eyebrow">SaaS-Ready Skills</p>
+    <h2 class="section-heading">What these reviews prove.</h2>
+    <p class="section-sub">Each review maps directly to a competency that SaaS hiring managers screen for. Here's the breakdown.</p>
+
+    <div class="skills-grid">
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F50D;</span>
+        <div class="skill-name">Needs Discovery</div>
+        <p class="skill-proof">"Took the time to understand my needs" ... "assessed my needs fully before recommending" — customers consistently describe a rep who asks first, then sells.</p>
+        <span class="skill-tag">Mentioned in 15+ reviews</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F91D;</span>
+        <div class="skill-name">Consultative Selling</div>
+        <p class="skill-proof">"Helped me make an informed decision" ... "explained everything clearly" — not pushing product, but guiding buyers to the right solution with expertise.</p>
+        <span class="skill-tag">Mentioned in 20+ reviews</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F4C8;</span>
+        <div class="skill-name">Upselling &amp; Expansion</div>
+        <p class="skill-proof">"Assisted us when we needed to increase the size of our unit" — identifies expansion opportunities in real-time and executes without friction.</p>
+        <span class="skill-tag">Proven in review</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x26A1;</span>
+        <div class="skill-name">Closing Speed</div>
+        <p class="skill-proof">"We were done in 8 minutes" ... "signed up ASAP, next day we were moving in" — moves fast from first contact to closed deal.</p>
+        <span class="skill-tag">Multiple examples</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F6E1;&#xFE0F;</span>
+        <div class="skill-name">Objection Handling</div>
+        <p class="skill-proof">"Patience of a saint, especially with me constantly changing my mind" — stays composed, keeps the deal alive, and closes anyway.</p>
+        <span class="skill-tag">Proven in review</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F525;</span>
+        <div class="skill-name">After-Hours Hustle</div>
+        <p class="skill-proof">"At closing time on a Friday night, he still continued to patiently help" ... "stayed outside of business hours" — does whatever it takes to close.</p>
+        <span class="skill-tag">Multiple examples</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F3C6;</span>
+        <div class="skill-name">Competitive Wins</div>
+        <p class="skill-proof">"After getting info from a number of storage places, it was clear immediately" ... "beat all his competitor quotes hands down" — wins against the field.</p>
+        <span class="skill-tag">Multiple examples</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F4AC;</span>
+        <div class="skill-name">Rapport &amp; Trust</div>
+        <p class="skill-proof">"A wonderful human being" ... "a real asset to the team" ... "a standout employee" — builds trust so deep that customers advocate unprompted.</p>
+        <span class="skill-tag">Mentioned in every review</span>
+      </div>
+
+      <div class="skill-card fade-up">
+        <span class="skill-icon">&#x1F504;</span>
+        <div class="skill-name">Retention &amp; Referral</div>
+        <p class="skill-proof">"I'd definitely book again simply because of the customer service" ... "would gladly recommend" — turns one-time buyers into repeat revenue and referrals.</p>
+        <span class="skill-tag">Mentioned in 25+ reviews</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── SCROLLING QUOTES ── -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span class="marquee-item">"<strong>Above and beyond</strong>" — Lucky Thompson</span>
+    <span class="marquee-item">"<strong>A standout employee</strong>" — Mari Kahn</span>
+    <span class="marquee-item">"<strong>A real asset to the team</strong>" — Sade Georgia</span>
+    <span class="marquee-item">"<strong>Outstanding service</strong>" — K Griffith</span>
+    <span class="marquee-item">"<strong>Smooth and stress-free</strong>" — Chanteese Esi</span>
+    <span class="marquee-item">"<strong>Beat all competitor quotes</strong>" — Dez Hun</span>
+    <span class="marquee-item">"<strong>Incredibly thorough and responsive</strong>" — Katy Ryder</span>
+    <span class="marquee-item">"<strong>A wonderful human being</strong>" — Mari Kahn</span>
+    <span class="marquee-item">"<strong>Done in 8 minutes</strong>" — Olivian D</span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">"<strong>Above and beyond</strong>" — Lucky Thompson</span>
+    <span class="marquee-item">"<strong>A standout employee</strong>" — Mari Kahn</span>
+    <span class="marquee-item">"<strong>A real asset to the team</strong>" — Sade Georgia</span>
+    <span class="marquee-item">"<strong>Outstanding service</strong>" — K Griffith</span>
+    <span class="marquee-item">"<strong>Smooth and stress-free</strong>" — Chanteese Esi</span>
+    <span class="marquee-item">"<strong>Beat all competitor quotes</strong>" — Dez Hun</span>
+    <span class="marquee-item">"<strong>Incredibly thorough and responsive</strong>" — Katy Ryder</span>
+    <span class="marquee-item">"<strong>A wonderful human being</strong>" — Mari Kahn</span>
+    <span class="marquee-item">"<strong>Done in 8 minutes</strong>" — Olivian D</span>
+  </div>
+</div>
+
+<!-- ── FEATURED REVIEWS ── -->
+<section class="featured-section">
+  <div class="section-inner">
+    <p class="section-eyebrow">Featured</p>
+    <h2 class="section-heading">What customers are saying.</h2>
+
+    <div class="featured-grid">
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">I had the pleasure of meeting Jamal, and he is truly <span class="highlight">a wonderful human being</span>. He provided a seamless service, was incredibly knowledgeable, and made the entire process simple and stress-free. Jamal guided me through every step with a friendly smile, professionalism, and patience. He not only explained the process clearly but also helped me select the right unit and handled the paperwork efficiently. <span class="highlight">He even went the extra mile</span> to ensure I fully understood everything. The company is very fortunate to have someone as trustworthy, dedicated, and personable as Jamal. He is <span class="highlight">a standout employee and an absolute asset to the team</span>.</p>
+        <div class="card-author">
+          <div class="card-avatar">MK</div>
+          <div>
+            <div class="card-name">Mari Kahn</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-competitive">Competitive Win</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">After getting info from a number of storage places <span class="highlight">it was clear immediately when speaking to Jamaal</span> that Safestore Chingford was the right place to choose. Jamaal was pleasant and professional, <span class="highlight">explained the fees and procedures very clearly</span>, was very welcoming and has a great sense of humour. Feel very comfortable with storing my belongings here — it is very clean, and everything works.</p>
+        <div class="card-author">
+          <div class="card-avatar">SC</div>
+          <div>
+            <div class="card-name">S.C.</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-closing">Closing Speed</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">We had a great experience with Jamal — <span class="highlight">he was so helpful</span> in getting us signed up and in our unit ASAP! We spoke to him on the phone a few times and he was <span class="highlight">incredibly thorough and responsive</span>, and the next day we were moving our stuff in. Moving house is stressful enough, and we were so pleased that this was the easiest element of our move. I know Jamal will be a <span class="highlight">great point of contact</span> — that gives us great peace of mind.</p>
+        <div class="card-author">
+          <div class="card-avatar">KR</div>
+          <div>
+            <div class="card-name">Katy Ryder</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-discovery">Needs Discovery</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamal at Safe Store Chingford provided <span class="highlight">outstanding service</span>. He was incredibly helpful, <span class="highlight">taking the time to understand my needs</span> and offering the best storage solutions. His knowledge and expertise were evident as he explained everything clearly and answered all my questions with patience. He made the whole process smooth and stress-free. I truly appreciate his <span class="highlight">professionalism and friendly approach</span>.</p>
+        <div class="card-author">
+          <div class="card-avatar">KG</div>
+          <div>
+            <div class="card-name">K Griffith</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Problem Solving</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Safe Store has the most efficient, professional and highly service-orientated staff. Special mention needs to be made of the super helpful Jamaal "Sales Consultant" who <span class="highlight">went above and beyond to solve a problem not of his own making</span>. The facility is spotlessly clean and gaining access to my unit was seamless. I cannot recommend Safestore Chingford highly enough.</p>
+        <div class="card-author">
+          <div class="card-avatar">DB</div>
+          <div>
+            <div class="card-name">Diane Britz</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamaal was incredibly friendly, helpful and went above and beyond to help make this booking experience smooth and easy in a quite personally stressful time. <span class="highlight">He was very knowledgeable and answered my many questions with ease and humour.</span> He actioned all my requests so quickly and I didn't have to worry about a thing! I'd definitely book another storage unit here simply because of the customer service!</p>
+        <div class="card-author">
+          <div class="card-avatar">LO</div>
+          <div>
+            <div class="card-name">Lioness Ola</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-hustle">After-Hours Hustle</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Excellent customer service from Jamaal, he went above and beyond to be helpful and solve an issue where we had some items that wouldn't fit in the unit we'd ordered. <span class="highlight">Even though the issue happened at closing time on a Friday night, he still continued to patiently help.</span> Thank you!</p>
+        <div class="card-author">
+          <div class="card-avatar">LT</div>
+          <div>
+            <div class="card-name">Lucky Thompson</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">I had the privilege of being assisted by Jamal over the telephone from the very first day. <span class="highlight">Jamal was very knowledgeable</span> and provided me with the right information, <span class="highlight">enabling me to make an informed decision</span>. He personally showed me to the unit and gave me a tour of the premises. Overall, a great experience — I would gladly recommend their services to anyone.</p>
+        <div class="card-author">
+          <div class="card-avatar">AI</div>
+          <div>
+            <div class="card-name">Alfred Iswa</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-discovery">Needs Discovery</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">I had an excellent experience thanks to Jamal. <span class="highlight">He was professional, knowledgeable, and incredibly helpful</span> throughout the entire process. Everything was explained clearly, and he made what could have been a stressful task feel easy and straightforward. I really appreciated his <span class="highlight">patience and attention to detail</span>. Outstanding customer service — highly recommended!</p>
+        <div class="card-author">
+          <div class="card-avatar">AM</div>
+          <div>
+            <div class="card-name">Amrita</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── ALL OTHER REVIEWS ── -->
+<section class="all-section">
+  <div class="section-inner">
+    <p class="section-eyebrow">More reviews</p>
+    <h2 class="section-heading">Every review is five stars.</h2>
+
+    <div class="all-grid">
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">I recently rented a unit and I couldn't be more impressed. From the moment I walked in, I was greeted with professionalism and a genuine willingness to help, especially from Jamal, who truly went above and beyond. He was knowledgeable, patient, and took the time to help me find the right unit. Definitely ask for Jamal — he's a true professional.</p>
+        <div class="card-author">
+          <div class="card-avatar">TM</div>
+          <div>
+            <div class="card-name">Talha Munir</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-retention">Retention &amp; Referral</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Amazing support from Jamal. He was incredibly helpful, professional and friendly throughout the whole process. He made everything smooth and stress-free. Excellent customer service! Will recommend to everyone.</p>
+        <div class="card-author">
+          <div class="card-avatar">CE</div>
+          <div>
+            <div class="card-name">Chanteese Esi</div>
+            <div class="card-meta">Local Guide · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-hustle">After-Hours Hustle</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Amazing service, they stayed outside of business hours so I could get my things — I recommend it 100%. Thank you Jamaal. He was very helpful during this stressful time.</p>
+        <div class="card-author">
+          <div class="card-avatar">DT</div>
+          <div>
+            <div class="card-name">Daniel Thomas</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Thank you so much, Jamaal! You've done an amazing job representing Safestore, and we really appreciate the work you put in. You're a real asset to the team.</p>
+        <div class="card-author">
+          <div class="card-avatar">SG</div>
+          <div>
+            <div class="card-name">Sade Georgia</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Amazing service, Jamaal was particularly amazing. He made sure we settled in nicely and showed us our unit. Went above and beyond to make sure we were happy with everything. We are definitely so glad we chose this particular branch. I'd definitely recommend!</p>
+        <div class="card-author">
+          <div class="card-avatar">AM</div>
+          <div>
+            <div class="card-name">Ahmed Mohamed</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-upsell">Upselling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamaal at Safestore Chingford offered exceptional customer service during our check-in experience including assisting us when we needed to increase the size of our unit. He was extremely professional and friendly. I would definitely use again and recommend to others.</p>
+        <div class="card-author">
+          <div class="card-avatar">KH</div>
+          <div>
+            <div class="card-name">Katie Hobson</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-discovery">Needs Discovery</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Currently in the process of house renovations and needed somewhere to store our belongings. Jamal was so helpful in helping us select a room and give us the best price possible. The whole process has been seamless plus we trust that our belongings will be safe here. Great experience and would recommend.</p>
+        <div class="card-author">
+          <div class="card-avatar">SK</div>
+          <div>
+            <div class="card-name">Sita Kanji</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamal provided excellent customer service and advice. I explained my need and he took the time to show me the options and pricing plans. Made the process much easier and I'd certainly recommend Safestore, Chingford.</p>
+        <div class="card-author">
+          <div class="card-avatar">NH</div>
+          <div>
+            <div class="card-name">Neil Hill</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-objection">Objection Handling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">OMG, what an amazing experience while signing up for a storage unit! He has the patience of a saint, especially with me constantly changing my mind about the room size and start date. He remained friendly, professional, and incredibly helpful throughout. Highly recommend!</p>
+        <div class="card-author">
+          <div class="card-avatar">CP</div>
+          <div>
+            <div class="card-name">Churnet Pieters</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamaal was very courteous and helpful. I was shown the options for storage facilities and given quotes on both options. I was even given a cool bottle of water on a hot day whilst waiting for a cab. Friendly, cheerful service. Highly recommend.</p>
+        <div class="card-author">
+          <div class="card-avatar">DS</div>
+          <div>
+            <div class="card-name">Darlene Skeete</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Staff were amazing — Ulrick, Jamal and Jason especially. We were reassured and made to feel comfortable about our storage. They made things easy for us even though our shipping company caused issues. A real credit to your company.</p>
+        <div class="card-author">
+          <div class="card-avatar">NB</div>
+          <div>
+            <div class="card-name">Nicholas Barr</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-closing">Closing Speed</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Great, quick and reliable service. Jamal attended me promptly, and was very professional. We were done in 8 minutes.</p>
+        <div class="card-author">
+          <div class="card-avatar">OD</div>
+          <div>
+            <div class="card-name">Olivian D</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-retention">Retention &amp; Referral</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Great service, Jamaal always super helpful &amp; chatty. Good price. Would recommend.</p>
+        <div class="card-author">
+          <div class="card-avatar">JT</div>
+          <div>
+            <div class="card-name">Joe Toogood</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-consultative">Consultative Selling</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Great company, reasonable price and fantastic customer service. Jamal in Chingford branch was very helpful and explained everything in detail. Very pleased, would definitely recommend!</p>
+        <div class="card-author">
+          <div class="card-avatar">KS</div>
+          <div>
+            <div class="card-name">Kalliopi Skamvougera</div>
+            <div class="card-meta">Local Guide · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-retention">Retention &amp; Referral</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Safe store Chingford has the best staff — they're so helpful and kind! Thanks to all 3 of you at the reception especially Jamal. He was so helpful. I've had the most positive experiences with them.</p>
+        <div class="card-author">
+          <div class="card-avatar">JB</div>
+          <div>
+            <div class="card-name">Josephine Benjamin</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-retention">Retention &amp; Referral</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">I have used this store in the past, but we had exceptional service today from Jamaal and Raya. I would definitely refer this branch.</p>
+        <div class="card-author">
+          <div class="card-avatar">JF</div>
+          <div>
+            <div class="card-name">Juliana Frederick-Byfield</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-closing">Closing Speed</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Excellent service from start to finish. Jamaal was friendly, helpful, and very quick to assist. The storage facility feels secure and well maintained. I couldn't ask for better service.</p>
+        <div class="card-author">
+          <div class="card-avatar">AV</div>
+          <div>
+            <div class="card-name">Alina Viasin</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-discovery">Needs Discovery</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Very helpful and knowledgeable staff. Assessed my needs fully before recommending the size of unit — even showed me a few units so that I could assess the size for myself. Paperwork was simple and straightforward. Special shout out to Jamaal. Great service all round.</p>
+        <div class="card-author">
+          <div class="card-avatar">AN</div>
+          <div>
+            <div class="card-name">Afshan Naqvi</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Brilliant service, Jamaal is amazing — super helpful and friendly, and very reasonable prices. We are SO glad to free up some space in our flat. Thank you!</p>
+        <div class="card-author">
+          <div class="card-avatar">TW</div>
+          <div>
+            <div class="card-name">Tabitha Wilkins</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-competitive">Competitive Win</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Got a great deal from Safe Store. Jamaal beat all his competitor quotes hands down — great job! Will definitely recommend.</p>
+        <div class="card-author">
+          <div class="card-avatar">DH</div>
+          <div>
+            <div class="card-name">Dez Hun</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-hustle">After-Hours Hustle</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">The best service. Jamaal went WAY over and above to help us out today. Many thanks sir.</p>
+        <div class="card-author">
+          <div class="card-avatar">LS</div>
+          <div>
+            <div class="card-name">Layf Shakur</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Best customer service at this Safestore lock up, the team are great, friendly, helpful and cut the BS! Jamaal is great, thanks for the great service. Parking right outside the doors for easy loading/unloading!</p>
+        <div class="card-author">
+          <div class="card-avatar">SJ</div>
+          <div>
+            <div class="card-name">SJ</div>
+            <div class="card-meta">Local Guide · Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamaal is lovely and always very helpful. Thank you for your support. It was a pleasure.</p>
+        <div class="card-author">
+          <div class="card-avatar">AW</div>
+          <div>
+            <div class="card-name">Agnieszka Watras</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-hustle">After-Hours Hustle</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamil was a great help. I had to get my stuff into storage on short notice and was able to get a ground floor locker for easier access. Jamil also stayed open a little later to make sure we got everything in and secured. Really appreciate the service.</p>
+        <div class="card-author">
+          <div class="card-avatar">RP</div>
+          <div>
+            <div class="card-name">Ross Perry</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-retention">Retention &amp; Referral</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Very happy with the price and Jamaal helped us with this. The room is looking great, clean and is exactly what we need. Thank you Jamal for your help.</p>
+        <div class="card-author">
+          <div class="card-avatar">OA</div>
+          <div>
+            <div class="card-name">Oana</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-closing">Closing Speed</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamal was very friendly, gave great service and made checking in super easy. Would use again, no question.</p>
+        <div class="card-author">
+          <div class="card-avatar">HH</div>
+          <div>
+            <div class="card-name">Harry Hanson-Smith</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card fade-up">
+        <span class="card-skill-tag tag-rapport">Rapport &amp; Trust</span>
+        <div class="card-stars">★★★★★</div>
+        <p class="card-quote">Jamal was so helpful. He couldn't have been more accommodating. I am very pleased with the service. A big thank you to Jamal.</p>
+        <div class="card-author">
+          <div class="card-avatar">MH</div>
+          <div>
+            <div class="card-name">Melanie Hawkins</div>
+            <div class="card-meta">Google Review</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p class="footer-name">Jamaal Rowe</p>
+  <p class="footer-role">Sales Professional</p>
+  <p class="footer-note">All reviews are real, verified 5-star Google Reviews left by customers who named Jamaal directly. No review was solicited or edited.</p>
+</footer>
+
+<!-- ── FADE-IN OBSERVER ── -->
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
